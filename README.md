@@ -27,5 +27,6 @@
 
  
  <img width="916" height="652" alt="Screenshot 2026-12-01 224327" src="https://github.com/user-attachments/assets/80586799-3f08-4cdd-b5ba-962adecd4fdc" />
+
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
